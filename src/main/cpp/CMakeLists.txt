@@ -81,8 +81,8 @@ else()
     velox
     GIT_REPOSITORY
     ${VELOX_SOURCE_URL}
-    feat/refine_json_deserializer
-    ${VELOX_REF})
+    GIT_TAG
+    feat/refine_json_deserializer)
 endif()
 if(TARGET gflags::gflags_shared)
   get_target_property(GFLAGS_SHARED_LIBRARY gflags::gflags_shared
